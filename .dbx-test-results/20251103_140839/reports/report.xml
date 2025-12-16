@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<testsuites disabled="0" errors="0" failures="2" tests="7" time="2.5367140769958496">
+	<testsuite disabled="0" errors="0" failures="2" name="Databricks Notebook Tests" skipped="0" tests="7" time="2.5367140769958496">
+		<testcase name="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/config/test_config.yml::all_tests" timestamp="2025-11-03T14:07:16.615054" classname="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/config/test_config.yml">
+			<failure type="failure" message="Task test_run failed with message: Unexpected failure while fetching notebook at /Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/config/test_config.yml: '/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/config/test_config.yml' is not a notebook."/>
+		</testcase>
+		<testcase name="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example::TestMyFirstTest.test_row_count" time="1.256249" timestamp="2025-11-03T14:08:39.101632" classname="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example"/>
+		<testcase name="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example::TestMyFirstTest.test_sum_column" time="0.352771" timestamp="2025-11-03T14:08:39.101632" classname="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example"/>
+		<testcase name="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example::TestMyFirstTest.test_total_amount" time="0.268453" timestamp="2025-11-03T14:08:39.101632" classname="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example">
+			<failure type="failure" message="Expected 300, got 301"/>
+		</testcase>
+		<testcase name="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example::TestMySecondTest.test_row_count" time="0.203078" timestamp="2025-11-03T14:08:39.101632" classname="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example"/>
+		<testcase name="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example::TestMySecondTest.test_sum_column" time="0.256209" timestamp="2025-11-03T14:08:39.101632" classname="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example"/>
+		<testcase name="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example::TestMySecondTest.test_total_amount" time="0.199956" timestamp="2025-11-03T14:08:39.101632" classname="/Workspace/users/james.parham@databricks.com/jparham_bundles/dbx_test_example/qa/files/src_code_example/tests/test_example"/>
+	</testsuite>
+</testsuites>

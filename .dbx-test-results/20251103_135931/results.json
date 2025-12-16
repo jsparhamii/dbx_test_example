@@ -1,0 +1,74 @@
+{
+  "summary": {
+    "total": 7,
+    "passed": 5,
+    "failed": 2,
+    "errors": 0
+  },
+  "tests": [
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMyFirstTest.test_row_count",
+      "status": "passed",
+      "duration": 1.4422767162322998,
+      "timestamp": "2025-11-03T13:59:19.694280",
+      "run_id": "540504670481873",
+      "error_message": null
+    },
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMyFirstTest.test_sum_column",
+      "status": "passed",
+      "duration": 0.4574871063232422,
+      "timestamp": "2025-11-03T13:59:19.694280",
+      "run_id": "540504670481873",
+      "error_message": null
+    },
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMyFirstTest.test_total_amount",
+      "status": "failed",
+      "duration": 0.26967549324035645,
+      "timestamp": "2025-11-03T13:59:19.694280",
+      "run_id": "540504670481873",
+      "error_message": "Expected 300, got 301"
+    },
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMySecondTest.test_row_count",
+      "status": "passed",
+      "duration": 0.30864477157592773,
+      "timestamp": "2025-11-03T13:59:19.694280",
+      "run_id": "540504670481873",
+      "error_message": null
+    },
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMySecondTest.test_sum_column",
+      "status": "passed",
+      "duration": 0.29637694358825684,
+      "timestamp": "2025-11-03T13:59:19.694280",
+      "run_id": "540504670481873",
+      "error_message": null
+    },
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMySecondTest.test_total_amount",
+      "status": "passed",
+      "duration": 0.2297964096069336,
+      "timestamp": "2025-11-03T13:59:19.694280",
+      "run_id": "540504670481873",
+      "error_message": null
+    },
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/config/test_config.yml",
+      "test_name": "all_tests",
+      "status": "failed",
+      "duration": 0,
+      "timestamp": "2025-11-03T13:59:31.159290",
+      "run_id": "762572753940746",
+      "error_message": "Task test_run failed with message: Unexpected failure while fetching notebook at /Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/config/test_config.yml: '/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/config/test_config.yml' is not a notebook."
+    }
+  ],
+  "timestamp": "2025-11-03T13:59:31.162863"
+}

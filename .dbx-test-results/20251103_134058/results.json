@@ -1,0 +1,20 @@
+{
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "errors": 0
+  },
+  "tests": [
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "all_tests",
+      "status": "failed",
+      "duration": 0,
+      "timestamp": "2025-11-03T13:40:58.611922",
+      "run_id": "51723154960726",
+      "error_message": "Task test_run failed with message: Workload failed, see run output for details."
+    }
+  ],
+  "timestamp": "2025-11-03T13:40:58.614267"
+}

@@ -1,0 +1,65 @@
+{
+  "summary": {
+    "total": 6,
+    "passed": 5,
+    "failed": 1,
+    "errors": 0
+  },
+  "tests": [
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMyFirstTest.test_row_count",
+      "status": "passed",
+      "duration": 1.369157314300537,
+      "timestamp": "2025-11-13T15:23:01.193119",
+      "run_id": "163669183623062",
+      "error_message": null
+    },
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMyFirstTest.test_sum_column",
+      "status": "passed",
+      "duration": 0.472428560256958,
+      "timestamp": "2025-11-13T15:23:01.193119",
+      "run_id": "163669183623062",
+      "error_message": null
+    },
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMyFirstTest.test_total_amount",
+      "status": "failed",
+      "duration": 0.19563889503479004,
+      "timestamp": "2025-11-13T15:23:01.193119",
+      "run_id": "163669183623062",
+      "error_message": "Expected 300, got 301"
+    },
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMySecondTest.test_row_count",
+      "status": "passed",
+      "duration": 0.3212592601776123,
+      "timestamp": "2025-11-13T15:23:01.193119",
+      "run_id": "163669183623062",
+      "error_message": null
+    },
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMySecondTest.test_sum_column",
+      "status": "passed",
+      "duration": 0.29268741607666016,
+      "timestamp": "2025-11-13T15:23:01.193119",
+      "run_id": "163669183623062",
+      "error_message": null
+    },
+    {
+      "notebook": "/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example",
+      "test_name": "TestMySecondTest.test_total_amount",
+      "status": "passed",
+      "duration": 0.20598721504211426,
+      "timestamp": "2025-11-13T15:23:01.193119",
+      "run_id": "163669183623062",
+      "error_message": null
+    }
+  ],
+  "timestamp": "2025-11-13T15:23:01.200094"
+}

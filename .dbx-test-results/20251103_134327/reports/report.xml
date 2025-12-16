@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<testsuites disabled="0" errors="0" failures="1" tests="6" time="3.0037343502044678">
+	<testsuite disabled="0" errors="0" failures="1" name="Databricks Notebook Tests" skipped="0" tests="6" time="3.0037343502044678">
+		<testcase name="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example::TestMyFirstTest.test_row_count" time="1.297609" timestamp="2025-11-03T13:43:27.594997" classname="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example"/>
+		<testcase name="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example::TestMyFirstTest.test_sum_column" time="0.523406" timestamp="2025-11-03T13:43:27.594997" classname="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example"/>
+		<testcase name="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example::TestMyFirstTest.test_total_amount" time="0.258441" timestamp="2025-11-03T13:43:27.594997" classname="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example">
+			<failure type="failure" message="Expected 300, got 301"/>
+		</testcase>
+		<testcase name="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example::TestMySecondTest.test_row_count" time="0.210601" timestamp="2025-11-03T13:43:27.594997" classname="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example"/>
+		<testcase name="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example::TestMySecondTest.test_sum_column" time="0.373496" timestamp="2025-11-03T13:43:27.594997" classname="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example"/>
+		<testcase name="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example::TestMySecondTest.test_total_amount" time="0.340182" timestamp="2025-11-03T13:43:27.594997" classname="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example"/>
+	</testsuite>
+</testsuites>

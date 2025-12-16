@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<testsuites disabled="0" errors="0" failures="1" tests="1" time="0.0">
+	<testsuite disabled="0" errors="0" failures="1" name="Databricks Notebook Tests" skipped="0" tests="1" time="0">
+		<testcase name="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example::all_tests" timestamp="2025-11-03T11:01:03.619015" classname="/Workspace/Users/james.parham@databricks.com/.bundle/dbx_test_example/dev/files/src_code_example/tests/test_example">
+			<failure type="failure" message="Task test_run failed with message: Workload failed, see run output for details."/>
+		</testcase>
+	</testsuite>
+</testsuites>

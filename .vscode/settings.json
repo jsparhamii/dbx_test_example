@@ -1,0 +1,16 @@
+{
+    "jupyter.interactiveWindow.cellMarker.codeRegex": "^# COMMAND ----------|^# Databricks notebook source|^(#\\s*%%|#\\s*\\<codecell\\>|#\\s*In\\[\\d*?\\]|#\\s*In\\[ \\])",
+    "jupyter.interactiveWindow.cellMarker.default": "# COMMAND ----------",
+    "sqltools.connections": [
+        {
+            "connectionMethod": "VS Code Extension (beta)",
+            "catalog": "system",
+            "previewLimit": 50,
+            "driver": "Databricks",
+            "schema": "information_schema",
+            "path": "/sql/1.0/warehouses/148ccb90800933a1",
+            "name": "az-sp",
+            "group": "testing"
+        }
+    ]
+}
